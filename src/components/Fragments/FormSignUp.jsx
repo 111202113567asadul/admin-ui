@@ -1,6 +1,7 @@
 import React from "react";
 import LabeledInput from "../Elements/LabeledInput";
 import Button from "../Elements/Button";
+import { Link } from "react-router-dom";
 
 function FormSignUp() {
   return (
@@ -92,13 +93,11 @@ function FormSignUp() {
       {/* sign up with google end */}
 
       {/* link start */}
-      <div className="flex justify-center">
-        <p className="text-xs text-gray-02">
-          Already have an account?{" "}
-          <a href="#" className="text-primary font-semibold">
-            Sign in here
-          </a>
-        </p>
+      <div className="flex justify-center text-sm text-gray-01">
+        Already have an account?&nbsp;
+        <Link to="/login" className="text-primary font-bold">
+          Sign In Here
+        </Link>
       </div>
       {/* link end */}
     </>
