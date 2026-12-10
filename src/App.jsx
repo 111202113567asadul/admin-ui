@@ -4,6 +4,7 @@ import SignUpPage from "./pages/signUp";
 import ErrorPage from "./pages/error";
 import DashboardPage from "./pages/dashboard";
 import BalancePage from "./pages/balance";
+import PageDashboard from "./latihan/pages/PageDashboard";
 import { createBrowserRouter, Link, RouterProvider } from "react-router-dom";
 
 function App() {
@@ -24,6 +25,10 @@ function App() {
     {
       path: "/balance",
       element: <BalancePage />,
+    },
+    {
+      path: "/latihan",
+      element: <PageDashboard />,
     },
   ]);
 
