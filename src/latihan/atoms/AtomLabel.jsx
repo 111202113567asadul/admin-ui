@@ -10,4 +10,4 @@ function AtomLabel({ children, ...props }) {
   );
 }
 
-export default AtomLabel;
+export default AtomLabel
